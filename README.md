@@ -1,6 +1,6 @@
 # Olá, eu sou o Gabriel Calid 👋
 
-### Estudante de Sistemas de Informação | Desenvolvedor C# & Python
+### Formado em Sistemas de Informação | Desenvolvedor C# & Java
 📍 Uberlândia, MG | 📧 [gabrielcalid@gmail.com](mailto:gabrielcalid@gmail.com)
 
 ---
