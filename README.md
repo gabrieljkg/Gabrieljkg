@@ -6,7 +6,7 @@
 ---
 
 ## 🚀 Sobre Mim
-Estudante de Sistemas de Informação na **Uniube** (conclusão 12/2025) com foco em desenvolvimento de software e análise de dados. Possuo sólida base em C#, Python e SQL, com experiência prática no desenvolvimento de sistemas utilizando Visual Studio 2022. Busco oportunidade como Desenvolvedor Júnior ou Analista Júnior.
+Formado em Sistemas de Informação na **Uniube** (conclusão 12/2025) com foco em desenvolvimento de software e análise de dados. Possuo sólida base em C#, Python e SQL, com experiência prática no desenvolvimento de sistemas utilizando Visual Studio 2022. Busco oportunidade como Desenvolvedor Júnior ou Analista Júnior.
 
 ---
 
